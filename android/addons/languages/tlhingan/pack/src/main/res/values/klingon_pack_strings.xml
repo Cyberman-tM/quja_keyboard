@@ -1,5 +1,11 @@
 <resources>
-    <string name="klingon_keyboard_description">Lateinisches Klingonisch-Layout quja’.</string>
+    <string name="klingon_keyboard_description">Lateinisches Klingonisch-Layout quja\'.</string>
     <string name="klingon_dictionary">Klingonisch</string>
-    <string name="klingon_dictionary_description">Wortvorschläge für quja’</string>
+    <string name="klingon_dictionary_description">Wortvorschläge für quja\'</string>
+    <string name="klingon_stylized_keyboard">Klingon quja\' - stylized Latin</string>
+    <string name="klingon_stylized_keyboard_description">Latin layout with custom vector glyphs based on Cormorant Garamond.</string>
+    <string name="klingon_unicode_keyboard">Klingon quja\' - Unicode pIqaD</string>
+    <string name="klingon_unicode_keyboard_description">CSUR Unicode pIqaD layout; a compatible font is required.</string>
+    <string name="klingon_unicode_numbers_keyboard">Klingon quja\' - Unicode numbers</string>
+    <string name="klingon_unicode_numbers_keyboard_description">CSUR Unicode pIqaD numbers and punctuation.</string>
 </resources>

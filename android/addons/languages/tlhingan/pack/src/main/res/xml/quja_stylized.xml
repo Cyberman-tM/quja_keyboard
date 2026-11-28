@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Draft for the optional Latin layout with custom vector glyphs.
+    The key outputs intentionally match quja.xml; only the visual key
+    representation will change when the glyph assets are selected.
+-->
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ask="http://schemas.android.com/apk/res-auto"
+    android:keyHeight="@integer/key_normal_height"
+    android:keyWidth="12%p"
+    android:horizontalGap="1px"
+    android:verticalGap="0px"
+    ask:autoCap="false">
+    <Row android:keyWidth="14%p">
+        <Key android:keyIcon="@drawable/glyph_q" android:codes="113" android:keyEdgeFlags="left" />
+        <Key android:keyIcon="@drawable/glyph_u" android:codes="117" />
+        <Key android:keyIcon="@drawable/glyph_j" android:codes="106" />
+        <Key android:keyIcon="@drawable/glyph_a" android:codes="97" />
+        <Key android:keyIcon="@drawable/glyph_apostrophe" android:codes="39" />
+        <Key android:codes="@integer/key_code_delete" android:keyWidth="28%p"
+            android:isRepeatable="true" android:keyEdgeFlags="right" />
+    </Row>
+    <Row android:keyWidth="14%p">
+        <Key android:keyIcon="@drawable/glyph_q_upper" android:codes="81" android:keyEdgeFlags="left" />
+        <Key android:keyIcon="@drawable/glyph_m" android:codes="109" />
+        <Key android:keyIcon="@drawable/glyph_i" android:codes="73" />
+        <Key android:keyIcon="@drawable/glyph_tlh" android:keyOutputText="tlh" />
+        <Key android:keyIcon="@drawable/glyph_o" android:codes="111" />
+        <Key android:keyIcon="@drawable/glyph_e" android:codes="101" />
+        <Key android:keyIcon="@drawable/glyph_h" android:codes="72" android:keyEdgeFlags="right" />
+    </Row>
+    <Row android:keyWidth="14%p">
+        <Key android:keyIcon="@drawable/glyph_d" android:codes="68" android:keyEdgeFlags="left" />
+        <Key android:keyIcon="@drawable/glyph_v" android:codes="118" />
+        <Key android:keyIcon="@drawable/glyph_l" android:codes="108" />
+        <Key android:keyIcon="@drawable/glyph_t" android:codes="116" />
+        <Key android:keyIcon="@drawable/glyph_b" android:codes="98" />
+        <Key android:keyIcon="@drawable/glyph_s" android:codes="83" />
+        <Key android:keyIcon="@drawable/glyph_p" android:codes="112" android:keyEdgeFlags="right" />
+    </Row>
+    <Row android:keyWidth="14%p">
+        <Key android:keyIcon="@drawable/glyph_ch" android:keyOutputText="ch" android:keyEdgeFlags="left" />
+        <Key android:keyIcon="@drawable/glyph_y" android:codes="121" />
+        <Key android:keyIcon="@drawable/glyph_w" android:codes="119" />
+        <Key android:keyIcon="@drawable/glyph_gh" android:keyOutputText="gh" />
+        <Key android:keyIcon="@drawable/glyph_r" android:codes="114" />
+        <Key android:keyIcon="@drawable/glyph_n" android:codes="110" />
+        <Key android:keyIcon="@drawable/glyph_ng" android:keyOutputText="ng" android:keyEdgeFlags="right" />
+    </Row>
+</Keyboard>

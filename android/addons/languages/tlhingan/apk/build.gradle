@@ -1,11 +1,25 @@
 ext.override_app_id = 'com.anysoftkeyboard.languagepack.tlhIngan.quja'
-ext.override_version_code = 1
-ext.override_version_name = '0.1.0-beta.1'
+ext.override_version_code = 3
+ext.override_version_name = '0.1.0-beta.3'
+ext.override_release_key_alias = 'quja-upload'
 ext.shouldBePublished = true
 ext.closedTestingTrackName = 'alpha'
 ext.openTestingTrackName = 'beta'
 
 apply from: "$rootDir/addons/gradle/pack_apk.gradle"
+
+// quja' is an add-on, not a standalone app: it does not need a launcher icon
+// or a launchable info activity. The common add-on template creates both, so
+// remove those entries from this add-on's generated manifest.
+tasks.named("generateActivitySources").configure {
+    doLast {
+        def generatedManifest = file("${buildDir.absolutePath}/generated/AndroidManifest.xml")
+        def manifestText = generatedManifest.getText("UTF-8")
+        manifestText = manifestText.replaceFirst(/(?s)\s*<activity\s+.*?<\/activity>/, "")
+        manifestText = manifestText.replaceFirst(/(?s)\s*<activity-alias\s+.*?<\/activity-alias>/, "")
+        generatedManifest.setText(manifestText, "UTF-8")
+    }
+}
 
 dependencies {
     implementation project(path: ':addons:languages:tlhingan:pack')

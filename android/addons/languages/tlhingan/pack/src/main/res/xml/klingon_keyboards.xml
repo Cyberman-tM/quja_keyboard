@@ -9,4 +9,25 @@
         description="@string/klingon_keyboard_description"
         defaultEnabled="true"
         index="1" />
+    <Keyboard
+        nameResId="@string/klingon_unicode_keyboard"
+        iconResId="@drawable/ic_status_klingon"
+        layoutResId="@xml/quja_unicode"
+        id="5a31b646-8e85-4e91-9e25-bb1e5a5b6bb0"
+        description="@string/klingon_unicode_keyboard_description"
+        index="2" />
+    <Keyboard
+        nameResId="@string/klingon_stylized_keyboard"
+        iconResId="@drawable/ic_status_klingon"
+        layoutResId="@xml/quja_stylized"
+        id="0e39a0ec-5e16-4f30-a89f-3efb4c2f7a10"
+        description="@string/klingon_stylized_keyboard_description"
+        index="3" />
+    <Keyboard
+        nameResId="@string/klingon_unicode_numbers_keyboard"
+        iconResId="@drawable/ic_status_klingon"
+        layoutResId="@xml/quja_unicode_numbers"
+        id="c4e4f531-0b90-4e32-bf89-5d98c0e29f87"
+        description="@string/klingon_unicode_numbers_keyboard_description"
+        index="4" />
 </Keyboards>

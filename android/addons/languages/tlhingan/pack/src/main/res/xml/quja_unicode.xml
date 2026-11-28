@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ask="http://schemas.android.com/apk/res-auto"
+    android:keyHeight="@integer/key_normal_height"
+    android:keyWidth="12%p"
+    android:horizontalGap="1px"
+    android:verticalGap="0px"
+    ask:autoCap="false">
+    <Row android:keyWidth="14%p">
+        <Key android:keyLabel="&#xF8DF;" android:codes="63711" android:keyEdgeFlags="left" />
+        <Key android:keyLabel="&#xF8E5;" android:codes="63717" />
+        <Key android:keyLabel="&#xF8D8;" android:codes="63704" />
+        <Key android:keyLabel="&#xF8D0;" android:codes="63696" />
+        <Key android:keyLabel="&#xF8E9;" android:codes="63721" />
+        <Key android:codes="@integer/key_code_delete" android:keyWidth="28%p"
+            android:isRepeatable="true" android:keyEdgeFlags="right" />
+    </Row>
+    <Row android:keyWidth="14%p">
+        <Key android:keyLabel="&#xF8E0;" android:codes="63712" android:keyEdgeFlags="left" />
+        <Key android:keyLabel="&#xF8DA;" android:codes="63706" />
+        <Key android:keyLabel="&#xF8D7;" android:codes="63703" />
+        <Key android:keyLabel="&#xF8E4;" android:codes="63716" />
+        <Key android:keyLabel="&#xF8DD;" android:codes="63709" />
+        <Key android:keyLabel="&#xF8D4;" android:codes="63700" />
+        <Key android:keyLabel="&#xF8D6;" android:codes="63702" android:keyEdgeFlags="right" />
+    </Row>
+    <Row android:keyWidth="14%p">
+        <Key android:keyLabel="&#xF8D3;" android:codes="63699" android:keyEdgeFlags="left" />
+        <Key android:keyLabel="&#xF8E6;" android:codes="63718" />
+        <Key android:keyLabel="&#xF8D9;" android:codes="63705" />
+        <Key android:keyLabel="&#xF8E3;" android:codes="63715" />
+        <Key android:keyLabel="&#xF8D1;" android:codes="63697" />
+        <Key android:keyLabel="&#xF8E2;" android:codes="63714" />
+        <Key android:keyLabel="&#xF8DE;" android:codes="63710" android:keyEdgeFlags="right" />
+    </Row>
+    <Row android:keyWidth="14%p">
+        <Key android:keyLabel="&#xF8D2;" android:codes="63698" android:keyEdgeFlags="left" />
+        <Key android:keyLabel="&#xF8E8;" android:codes="63720" />
+        <Key android:keyLabel="&#xF8E7;" android:codes="63719" />
+        <Key android:keyLabel="&#xF8D5;" android:codes="63701" />
+        <Key android:keyLabel="&#xF8E1;" android:codes="63713" />
+        <Key android:keyLabel="&#xF8DB;" android:codes="63707" />
+        <Key android:keyLabel="&#xF8DC;" android:codes="63708" android:keyEdgeFlags="right" />
+    </Row>
+</Keyboard>

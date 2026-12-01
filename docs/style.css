@@ -76,6 +76,9 @@ main { width: min(100% - 64px, 1320px); margin: auto; }
 .download-panel h3 { margin: 0 0 8px; font: 400 1.55rem/1.2 var(--serif); }
 .download-panel p:not(.panel-label) { max-width: 560px; margin: 0; color: var(--muted); font-size: .9rem; }
 .download-links { min-width: 192px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.download-links-store { display: grid; grid-template-columns: minmax(0, 1fr) 176px; align-items: center; gap: 12px 20px; }
+.download-links-store .play-qr { grid-column: 2; grid-row: 1 / span 3; display: block; width: 176px; height: auto; padding: 8px; background: #f1eee5; }
+.download-links-store .text-link { grid-column: 1; }
 .download-links .text-link { font-size: .81rem; }
 .button-disabled { min-height: auto; padding: 8px 10px; border-color: var(--line); color: var(--faint); font-size: .75rem; cursor: default; }
 .editor-note { grid-column: 2; padding: 12px 15px; border-left: 2px solid var(--warm); background: #26251f; color: var(--muted); font-size: .8rem; }
@@ -131,6 +134,8 @@ main { width: min(100% - 64px, 1320px); margin: auto; }
   .download-section { grid-template-columns: .55fr 1.45fr; column-gap: 35px; }
   .download-panel { grid-template-columns: 1fr; }
   .download-links { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .download-links-store { display: grid; grid-template-columns: minmax(0, 1fr) 140px; }
+  .download-links-store .play-qr { width: 140px; }
   .editor-note { grid-column: 2; }
 }
 @media (max-width: 640px) {
@@ -157,6 +162,8 @@ main { width: min(100% - 64px, 1320px); margin: auto; }
   .download-section .section-heading { margin-bottom: 27px; }
   .download-panel { padding: 23px 20px; gap: 20px; }
   .download-links { align-items: flex-start; flex-direction: column; }
+  .download-links-store { display: flex; flex-direction: column; align-items: flex-start; }
+  .download-links-store .play-qr { width: 150px; order: 2; }
   .download-section .editor-note { margin-top: 15px; }
   .keyboard-section, .community-section, .feature-list-section, .install-section { grid-template-columns: 1fr; gap: 25px; }
   .feature-list-content ul { grid-template-columns: 1fr; }

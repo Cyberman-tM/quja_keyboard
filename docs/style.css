@@ -107,6 +107,8 @@ main { width: min(100% - 64px, 1320px); margin: auto; }
 .feature-card h2 { margin: 22px 0 9px; font: 400 1.55rem var(--serif); }
 .feature-card p { margin: 0; color: var(--muted); font-size: .91rem; }
 .feature-list-section, .install-section { display: grid; grid-template-columns: .65fr 1.35fr; column-gap: 4vw; }
+.ios-section { display: grid; grid-template-columns: .65fr 1.35fr; column-gap: 4vw; }
+.ios-content { max-width: 760px; }
 .feature-list-content ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 30px; margin: 0; padding-left: 1.2em; color: var(--muted); font-size: .91rem; }
 .install-content { display: grid; grid-template-columns: 1fr; gap: 0; }
 .install-card + .install-card { padding-top: 34px; border-top: 1px solid var(--line); }
@@ -165,7 +167,7 @@ main { width: min(100% - 64px, 1320px); margin: auto; }
   .download-links-store { display: flex; flex-direction: column; align-items: flex-start; }
   .download-links-store .play-qr { width: 150px; order: 2; }
   .download-section .editor-note { margin-top: 15px; }
-  .keyboard-section, .community-section, .feature-list-section, .install-section { grid-template-columns: 1fr; gap: 25px; }
+  .keyboard-section, .community-section, .feature-list-section, .install-section, .ios-section { grid-template-columns: 1fr; gap: 25px; }
   .feature-list-content ul { grid-template-columns: 1fr; }
   .install-content { grid-template-columns: 1fr; gap: 0; }
   .install-card, .install-card + .install-card { padding: 25px 0; border-left: 0; }

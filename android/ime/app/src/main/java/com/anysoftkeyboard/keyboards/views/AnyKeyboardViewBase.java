@@ -1201,7 +1201,7 @@ public class AnyKeyboardViewBase extends View implements InputViewBinder, Pointe
             mKeyboardNameFontMetrics = paint.getFontMetrics();
           }
           fm = mKeyboardNameFontMetrics;
-        } else if (label.length() > 1 && key.getCodesCount() < 2) {
+        } else if (label.length() > 1 && key.getCodesCount() < 2 && key.text == null) {
           setPaintForLabelText(paint);
           if (mLabelFontMetrics == null) mLabelFontMetrics = paint.getFontMetrics();
           fm = mLabelFontMetrics;
